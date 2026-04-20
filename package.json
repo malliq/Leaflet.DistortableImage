@@ -1,0 +1,12 @@
+{
+  "name": "@malliq/leaflet-distortableimage",
+  "version": "0.21.8",
+  "description": "Leaflet distortable image plugin - dist only vendor package",
+  "main": "dist/leaflet.distortableimage.js",
+  "style": "dist/leaflet.distortableimage.css",
+  "dependencies": {
+    "exif-js": "^2.3.0",
+    "leaflet-toolbar": "0.4.0-alpha.2",
+    "webgl-distort": "0.0.2"
+  }
+}
