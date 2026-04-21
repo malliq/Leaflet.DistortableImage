@@ -8,5 +8,6 @@
     "exif-js": "^2.3.0",
     "leaflet-toolbar": "0.4.0-alpha.2",
     "webgl-distort": "0.0.2"
-  }
+  },
+  "license": "MIT"
 }
